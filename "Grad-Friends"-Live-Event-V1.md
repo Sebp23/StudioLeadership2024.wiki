@@ -9,11 +9,11 @@ We're offering an informal support session with an open dialogue format, where u
 
 The Program is called Grad Friends :) 
 
-Session Date: [TBD]
+**Session Date:** [TBD]
 
-Time:: [TBD]
+**Time:** [TBD]
 
-Platform: Zoom
+**Platform:** Zoom
 
 The sessions format is open dialogue, where undergrads could meet with a graduate student to talk through team collaboration issues or pain points.
 Signup for the session is open to undergrad students. Links to an external site.
