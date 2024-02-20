@@ -17,6 +17,7 @@ Grad Friends :)
 
 ## Event Plan:
 Setup: [TBD]
+
 Two Interaction Design MA Program students facilitate one undergraduate student in a friendly and inquisitive session.
 
 * In person introductions in the undergraduate classroom.
