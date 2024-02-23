@@ -40,6 +40,8 @@ Grad Friends :)
 * What is your project?
 * What is your role?
 
+_Make sure the students know their roles and what their tasks to help them prevent roadblocks._
+
 ### Part 2: Meeting Process
 
 Investigate Commitments:
