@@ -69,7 +69,6 @@ Check Out/Debrief
 * Aid them in finding cues and triggers in their daily lives that can help them practice some of these behaviors.
     * What are some things you are already doing in your day-to-day that you could alter to serve this goal?
     * What are some ways you can incentivize yourself to practice these habits?
-* Atomic Habit’s methods for creating and altering habits is a good guide and keystone for this kind of conversation.
 
 Prompt For Follow-ups
 
