@@ -39,6 +39,7 @@ Grad Friends :)
 
 * What is your project?
 * What is your role?
+* _Find ways to let students quickly get in touch if necessary (i.e. teams channel)_
 
 _Make sure the students know their roles and what their tasks to help them prevent roadblocks._
 
