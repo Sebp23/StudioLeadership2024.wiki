@@ -39,6 +39,7 @@ Grad Friends :)
 
 * What is your project?
 * What is your role?
+* What are the major challenges that come to mind for your project?
 * _Find ways to let students quickly get in touch if necessary (i.e. teams channel)_
 
 _Make sure the students know their roles and what their tasks to help them prevent roadblocks._
