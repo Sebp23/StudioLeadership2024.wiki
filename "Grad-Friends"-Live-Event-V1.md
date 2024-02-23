@@ -9,9 +9,9 @@ We're offering an informal support session with an open dialogue format, where u
 
 The Program is called Grad Friends :) 
 
-**Session Date:** [TBD]
+**Session Date:** March 5th
 
-**Time:** [TBD]
+**Time:** 9am - 10am central time
 
 **Platform:** Zoom
 
