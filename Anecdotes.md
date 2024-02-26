@@ -10,3 +10,7 @@ I really love this story because I think it encapsulates the responsibilities an
 
 # Gabriel
 ## Week 1:
+
+"Earn your leadership every day." —Michael Jordan
+
+I like this quote a lot. To be a successful leader, you need to be that leader every day. People look up to you for guidance and direction, and if you aren't putting your all into leading your team then your team will suffer. 
