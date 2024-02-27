@@ -13,9 +13,7 @@ The Program is called Grad Friends :)
 * **March 5th:** Introduction!
 * **Group Sessions** on Fridays: Sign up for sessions with Jo-Nell!
 
-**Session Time:** 
-
-3 - 4 pm Central
+**Session Time:** 3 - 4 pm Central
 
 **Platform:** Zoom
 
