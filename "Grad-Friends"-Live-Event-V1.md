@@ -1,22 +1,24 @@
 # "Grad Friends" V1
 
 ## Invitation for the Event:
-Hello IAM Students,
+Hey Everyone!
 
 We're a group of Graduate Students in the Interaction Design, MA program. We are at the end of the Program and about to complete the Thesis. At this point in our Program, the work focuses on collaborative development, team building, and leadership.
 
-We're offering an informal support session with an open dialogue format, where undergrad students working on teams could meet with a graduate student to talk through team collaboration issues or pain points. Additionally, if you were interested in the MA interaction Design program, we would love to answer any questions about the experience. 
+We're offering an informal support session with an open dialogue format, where undergrad students working on teams could meet with graduate students to talk through team collaboration issues or pain points. Additionally, if you are interested in the MA Interaction Design program, we would love to answer any questions about the experience. 
 
 The Program is called Grad Friends :) 
 
-**Session Date:** March 5th
+**Session Dates:**
+* March 5th: Introduction!
+* Group Sessions on Fridays: Sign up for sessions with Jo-Nell!
 
-**Time:** 9am - 10am central time
+**Session Time:** 3 - 4 pm Central
 
 **Platform:** Zoom
 
-The sessions format is open dialogue, where undergrads could meet with a graduate student to talk through team collaboration issues or pain points.
-Signup for the session is open to undergrad students. Links to an external site.
+The format for the sessions is open dialogue, where undergrads could meet with graduate students to talk through team collaboration issues or pain points.
+Sign-up for the sessions is open to undergrad students, please let Jo-Nell know if you'd like to sign up for a session!
 
 Thank you, 
 
@@ -27,13 +29,13 @@ Grad Friends :)
 ## Event Plan:
 ### Setup: Whole Team
 
-3 Interaction Design MA Program students facilitate one undergraduate student in a friendly and inquisitive session.
+3 Interaction Design MA Program students facilitate a group of undergraduate students in a friendly and inquisitive session.
 
-* In person introductions in the undergraduate classroom.
-      Explain benefits of Grad Friends, share intentions.
-* First Meeting, build trust, provide space for dialogue.
+* In-person introductions in the undergraduate classroom.
+      Explain the benefits of Grad Friends and share intentions.
+* First Meeting, build trust and provide space for dialogue.
 * Second Meeting, reinforce safe space, follow up, listen.
-* Office Hours available via zoom in Studio Leadership course. 9:00 pm saved for undergraduate access.
+* Session sign-ups are available for undergraduate students in the class, speak with Jo-Nell to sign up!
 
 ### Part 1: Intro and Check-in
 
@@ -43,7 +45,7 @@ Grad Friends :)
 
 _Find ways to let students quickly get in touch if necessary (i.e. teams channel)_
 
-_Make sure the students know their roles and what their tasks to help them prevent roadblocks._
+_Make sure the students know their roles and what their tasks are to help them prevent roadblocks._
 
 ### Part 2: Meeting Process
 
@@ -55,7 +57,7 @@ Investigate Commitments:
 * Refrain from offering opinions.
 * Do not ask leading questions where you think you know how he or she will answer.
 
-Question Guide: _Do not theorize about the subject or provide any advising or solutions._
+Question Guide: _Do not theorize about the subject or provide any advice or solutions._
 
 * What about X makes you Y Z?
 * Would you explain a specific example?
@@ -76,9 +78,9 @@ Check Out/Debrief
 Prompt For Follow-ups
 
 * Don’t assume they are going to come for a follow-up.
-* Don’t push them to follow-up if they are uninterested.
+* Don’t push them to follow up if they are uninterested.
 * Ask them if they would like us to do another check-in and offer an interval. I.e., 1 week later, 2 weeks later, or a month later.
-* Assure them that dates can be changed or meetings cancelled if conflicts arise.
+* Assure them that dates can be changed or meetings canceled if conflicts arise.
 * If they aren’t interested in doing a follow-up let them know they can always contact us if they change their mind.
 
 
