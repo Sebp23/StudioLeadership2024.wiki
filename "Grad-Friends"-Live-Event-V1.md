@@ -10,8 +10,8 @@ We're offering an informal support session with an open dialogue format, where u
 The Program is called Grad Friends :) 
 
 **Session Dates:**
-* March 5th: Introduction!
-* Group Sessions on Fridays: Sign up for sessions with Jo-Nell!
+* **March 5th:** Introduction!
+* **Group Sessions** on Fridays: Sign up for sessions with Jo-Nell!
 
 **Session Time:** 3 - 4 pm Central
 
