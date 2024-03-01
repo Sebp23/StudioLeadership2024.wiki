@@ -30,17 +30,21 @@ Grad Friends :)
 * Second Meeting, reinforce safe space, follow up, listen.
 * Session sign-ups are available for undergraduate students in the class, speak with Jo-Nell to sign up!
 
-### Part 1: Intro and Check-in
+### Part 1: Intro to class
 
-* What is your project?
-* What is your role?
-* What are the major challenges that come to mind for your project?
+* Izabela and Gabriel introduce the project in person with Dave Gerding. Sebastian will be there on Zoom with someone else's computer.
 
 _Find ways to let students quickly get in touch if necessary (i.e. teams channel)_
 
 _Make sure the students know their roles and what their tasks are to help them prevent roadblocks._
 
 ### Part 2: Meeting Process
+
+**Intro Meeting question examples:**
+
+* What is your project?
+* What is your role?
+* What are the major challenges that come to mind for your project?
 
 Investigate Commitments:
 
