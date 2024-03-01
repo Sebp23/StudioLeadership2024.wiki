@@ -9,16 +9,9 @@ We're offering an informal support session with an open dialogue format, where u
 
 The Program is called Grad Friends :) 
 
-**Session Dates:**
-* **March 5th:** Introduction!
-* **Group Sessions** on Fridays: Sign up for sessions with Jo-Nell!
+Shortly after we send this invite, you will be added to a new Team on Microsoft Teams called "Grad Friends 2024". In this Team, there will be a Microsoft Form that you can quickly fill out with your name, email, and a short description of what you want to talk about with one of us! If you have anything you want to talk about regarding your current capstone project and think a graduate who has gone through your journey before would be able to help, go ahead and fill out the form. Then one of us will reach out to discuss a time to meet over Teams!
 
-**Session Time:** 3 - 4 pm Central
-
-**Platform:** Zoom
-
-The format for the sessions is open dialogue, where undergrads could meet with graduate students to talk through team collaboration issues or pain points.
-Sign-up for the sessions is open to undergrad students, please let Jo-Nell know if you'd like to sign up for a session!
+Sign-up for the sessions is open to undergrad students in your class.
 
 Thank you, 
 
