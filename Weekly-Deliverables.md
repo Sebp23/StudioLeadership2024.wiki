@@ -9,6 +9,8 @@
 [See Issues Page](https://github.com/Sebp23/StudioLeadership2024/issues/1)
 
 ## Week 2:
+* [18 Project Management Strategies](https://www.smartsheet.com/content/project-management-strategies)
+* [5 things every great project manager should do regularly](https://monday.com/blog/project-management/7-tips-becoming-effective-project-manager/)
 
 # Gabriel
 ## Week 1:
