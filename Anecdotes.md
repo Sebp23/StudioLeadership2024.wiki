@@ -8,6 +8,12 @@ Recently, my mother told me a story about a conversation she had with the chairm
 
 I really love this story because I think it encapsulates the responsibilities and principles of a good leader. It is a demonstration of someone who does not put their own personal priorities above the priorities of the people they represent, and who lets go of their ego for decisions and situations that greatly impact the people they lead. It's the makings of an excellent leader.
 
+## Week 2:
+
+There is an influencer by the name of Amir Satvat on LinkedIn who is currently one of, if not the most popular video game profiles on the platform. He pushes for a kinder, and less intimidating standard for those working in the industry and he is always on top of industry news. Throughout this last year, as the industry has seen wave after wave of layoffs, he has been extremely diligent in getting resources put together with not only a list of nearly every available job in the industry, but also volunteer opportunities for recently laid-off employees to practice interviewing, and to have their resume reviewed. He also writes pieces about developers who have been laid off, to help their profile be seen by those who follow him.
+
+Without a doubt, Amir is an excellent example of a positive leader, who offers guidance not only to people who follow him but to the entire industry.
+
 # Gabriel
 ## Week 1:
 
