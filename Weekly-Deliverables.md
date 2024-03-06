@@ -17,3 +17,5 @@
 [See Issues Page](https://github.com/Sebp23/StudioLeadership2024/issues/3)
 
 ## Week 2:
+* [21 Project Management Tips for Beginners](https://www.indeed.com/career-advice/career-development/project-management-tips-for-beginners)
+* [10 Project Management Tips for Non-Project Managers](https://graduate.northeastern.edu/resources/project-management-tips/)
