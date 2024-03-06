@@ -20,3 +20,7 @@ Without a doubt, Amir is an excellent example of a positive leader, who offers g
 "Earn your leadership every day." —Michael Jordan
 
 I like this quote a lot. To be a successful leader, you need to be that leader every day. People look up to you for guidance and direction, and if you aren't putting your all into leading your team then your team will suffer. 
+
+## Week 2
+
+An important thing about being a leader is to be prepared for things to go wrong. This is a much less professional example, but still something that made me think. I planned a bunch of fun things to do while a friend is visiting, and one night we were planning on going bowling. We got to the alley only to find it was closed and there are no other alleys nearby. We ended up just going to a restaurant, but we were bummed. I was the 'event planner' so to speak, and I had no backup plan. In this case it wasn't a big deal, but on other settings not having a plan could be disastrous. 
