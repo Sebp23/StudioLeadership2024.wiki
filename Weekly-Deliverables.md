@@ -3,6 +3,13 @@
 [See Issues Page
 ](https://github.com/Sebp23/StudioLeadership2024/issues/2)
 ## Week 2:
+* https://slack.com/blog/collaboration/5-tips-for-effective-collaboration-at-work
+* https://www.teamgantt.com/project-management-guide/how-to-plan-a-project
+* https://www.simplilearn.com/what-is-a-project-management-plan-article
+* https://clickup.com/blog/team-management/
+* https://theundercoverrecruiter.com/manage-team-effectively/
+
+
 
 # Sebastian
 ## Week 1:
