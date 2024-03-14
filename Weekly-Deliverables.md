@@ -8,6 +8,8 @@
 * https://www.simplilearn.com/what-is-a-project-management-plan-article
 * https://clickup.com/blog/team-management/
 * https://theundercoverrecruiter.com/manage-team-effectively/
+## Week 3:Outlines for Bill's class on Friday
+
 
 
 
