@@ -8,7 +8,13 @@
 * https://www.simplilearn.com/what-is-a-project-management-plan-article
 * https://clickup.com/blog/team-management/
 * https://theundercoverrecruiter.com/manage-team-effectively/
-## Week 3:Outlines for Bill's class on Friday
+## Week 3: Outlines for Bill's class on Friday
+* Introduce selves and major 
+* Explain what out class and what we’re offering, what’s Grad Friends
+* Explain how to sign up
+* Send link to Bill and and let students know he has it
+* Any questions?
+
 
 
 
