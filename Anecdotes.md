@@ -14,6 +14,14 @@ There is an influencer by the name of Amir Satvat on LinkedIn who is currently o
 
 Without a doubt, Amir is an excellent example of a positive leader, who offers guidance not only to people who follow him but to the entire industry.
 
+## Week 3:
+
+As a sequel to my week 1 anecdote, things escalated quite quickly after my mum took the up the board chair. There was a wave of layoffs issued by the CEO that were allegedly done in a toxic, unprofessional, and concerning manner. This was one of the first things my mum had to deal with as chairman of the board. She was visibly stressed, but she managed to hunker down, go through the investigation process, and challenge her own biases from her friendly relationship with the CEO to make the final decision that he was no longer what Seattle Humane needed. While she did not make that decision alone, she still had to face a steep hill as a leader in a completely unexpected situation. She guided her peers and ensured that things would go as smoothly as they could during a stressful and eventful time. She demonstrated excellent leadership skills that will benefit the company in the long run.
+
+## Week 4:
+
+
+
 # Gabriel
 ## Week 1:
 
