@@ -14,6 +14,8 @@
 * Explain how to sign up
 * Send link to Bill and and let students know he has it
 * Any questions?
+## Week 4: Survey to Request Meeting
+https://forms.office.com/r/A0Dhw8KqNr
 
 
 
