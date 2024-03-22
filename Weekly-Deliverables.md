@@ -23,14 +23,14 @@
 ## Week 1:
 [See Issues Page](https://github.com/Sebp23/StudioLeadership2024/issues/1)
 
-## Week 2:
+## Week 2: Project Management Tips
 * [18 Project Management Strategies](https://www.smartsheet.com/content/project-management-strategies)
 * [5 things every great project manager should do regularly](https://monday.com/blog/project-management/7-tips-becoming-effective-project-manager/)
 
-## Week 3:
+## Week 3: Meeting Sign-Up Form
 https://forms.office.com/r/A0Dhw8KqNr
 
-## Week 4:
+## Week 4: Add Opt-In Students to Team
 https://github.com/Sebp23/StudioLeadership2024/issues/12
 
 # Gabriel
