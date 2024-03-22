@@ -14,8 +14,6 @@
 * Explain how to sign up
 * Send link to Bill and and let students know he has it
 * Any questions?
-## Week 4: Survey to Request Meeting
-https://forms.office.com/r/A0Dhw8KqNr
 
 
 
@@ -28,6 +26,9 @@ https://forms.office.com/r/A0Dhw8KqNr
 ## Week 2:
 * [18 Project Management Strategies](https://www.smartsheet.com/content/project-management-strategies)
 * [5 things every great project manager should do regularly](https://monday.com/blog/project-management/7-tips-becoming-effective-project-manager/)
+
+## Week 4:
+https://forms.office.com/r/A0Dhw8KqNr
 
 # Gabriel
 ## Week 1:
