@@ -20,7 +20,11 @@ As a sequel to my week 1 anecdote, things escalated quite quickly after my mum t
 
 ## Week 4:
 
+I was recently watching an interview with Todd Howard, where he said, "Whenever you're on a team, even if it's 4 people or 400 people, learning how to use everybody's skills and work together is what gets you the best game". I've always believed that the final quality of a creative product depends on how the team works together and how their skills are properly utilized. There's a lot of wisdom in Todd's quote, and is a good guideline for anyone leading a creative project.
 
+## Week 5:
+
+Continuing from my previous anecdote, Todd constantly credits his team. Never does he say "I did this..." or anything along those lines. Instead, he uses "we" and "us" anytime he talks about team decisions and successes. On top of that, he takes responsibility and recognizes his shortcomings as a leader and team member. It's a subtle way of speaking about his team, but a testament to who he is as a team leader, as he not only utilizes the skills of his team, he also respects and recognizes their value to the project.
 
 # Gabriel
 ## Week 1:
