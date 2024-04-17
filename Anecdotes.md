@@ -36,3 +36,7 @@ I like this quote a lot. To be a successful leader, you need to be that leader e
 ## Week 2
 
 An important thing about being a leader is to be prepared for things to go wrong. This is a much less professional example, but still something that made me think. I planned a bunch of fun things to do while a friend is visiting, and one night we were planning on going bowling. We got to the alley only to find it was closed and there are no other alleys nearby. We ended up just going to a restaurant, but we were bummed. I was the 'event planner' so to speak, and I had no backup plan. In this case it wasn't a big deal, but on other settings not having a plan could be disastrous. 
+
+## Week 3
+
+I saw a post on Reddit recently about a manager rewarding his team. His team did really well on a project, so he felt the need to recognize their efforts. He went to his boss and told them about how well the team did, and the big boss sent out letters to the entire team thanking them for their hard work. Positive reinforcement like this is proven to have a much better effect than negative reinforcement. This story just struck me as something a good leader would do and it is something to keep in mind when leading a team. 
