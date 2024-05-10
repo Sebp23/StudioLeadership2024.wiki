@@ -1,6 +1,6 @@
 # Link to Twine File:
 
-Download from link below:
+Download from link:
 https://github.com/Sebp23/StudioLeadership2024/blob/main/StudioLeadershipFinalArtifact.html
 
 # Our Process:
