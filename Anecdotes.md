@@ -1,5 +1,44 @@
 # Izabela
 ## Week 1:
+I found a story online while looking up short leadership stories at work. 
+
+“I once had a boss called Rusty. Rusty was the most unassuming person you'd ever see running an ISP Call Centre in the early 2000's. Rusty wasn't technical at all, having spent 20 years managing a supermarket. However, what Rusty did have was awesome staff management skills.
+
+Every day he'd bring in a cooler full of drinks and snacks for the staff. He kept a lolly jar on his desk full of our favourite sweets, and he always backed us up in front of customers.
+
+Management would often send through directives that Rusty would send on and go "yeah, do whatever they want...unless you think it's wrong...then do whatever you think you should - just keep me informed".
+
+We always got our work done for Rusty because we wanted to keep him around. Eventually he was made redundant when the company got bought out. He’s now the state manager for one of the largest supermarket chains in Australia.”
+
+Having worked in any field in a management position has transferable skills with good people skills. You can learn technical skills later on, or not as was in this story. There’s more to being a leader than just being an expert in subject.
+
+## Week 2: 
+I wanted to expand on this story above with a personal experience where my manager at a smoothie shop job in a gym at a college. She said to do as she does, regarding to shortcuts and what we can do when there’s no customer around. The job was easy and fun because of her.
+We had a lot of regulars who loved her and I think we had people stop by and buy things just because they wanted to talk with my manager.
+
+A lot of people wanted to come by and work for us because it was a fun place to be. Great leaders will bring people together to have fun even at a mediocre job. 
+
+## Week 3:
+My favorite leader at work was my supervisor Danielle. She had a very high position and was constantly in meetings. If you ever needed her for something she’d find a few minutes to get on a call with you and talk with you. 
+I was just a temp worker but she took 2 or 3 days to train me and answer all my questions, saying they were good questions and not making it feel like I was asking unnecessary thigs. Thanks to her I picked up the jobs skills quickly and was working at the same pace as others. 
+A lot of managers can’t find the time to train you and answer all the little questions. We become not as good of workers then who mess up a lot because we were never fully taught everything or no one has time for us. Before I left Danielle was moved to an even higher position as an actual team supervisor and I’m sure she will excel in it and make her whole team feel welcome, making them a top performing in the company. 
+
+## Week 4: 
+"The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires."
+-William Arthur Ward
+
+I can’t say I’ve ever been inspired yet but I’ve had great teachers who give detailed explanations and demonstrations. 
+I agree that the worst teachers tell what needs to be said and leave it at that. 
+
+
+## Week 5:
+"A leader is best when people barely know he exists. When his work is done, his aim fulfilled, they will say: we did it ourselves."
+-Lao Tzu
+
+This quote stuck out to me because I find this true. Leaders know they have reliable people and teams working for them. They trust them to do their jobs correctly while the workers feel secure and confident to do their work. Workers will come together as a team and complete the job, feeling accomplished.
+
+## Week 6:
+
 
 # Sebastian
 ## Week 1:
