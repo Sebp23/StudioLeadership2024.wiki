@@ -44,15 +44,15 @@ Today I came across the story of princess Diana shaking hands with an AIDS patie
 At my community college two of my friends had decided to start an improv club together. The club got a lot of interest and had many people show up because my friends were involved in other student organizations as well and gathered up students to join. Most of the students didn’t know how to improv so my friends taught them games and invited everyone out to other colleges improv shows as well as a local free one that ran every Thursday. 
 This got students very invested in the club and it lasted until the end of the year. Unfortunately the main friend leading it got a job and couldn’t run it anymore and it fell apart the last few sessions. Thanks to my friends passion for improv he managed to create a very popular club in a very short time. 
 
-Week 8: 
+##Week 8: 
 My community college really managed to bring out the community. As I mentioned before my friends and I were involved in school clubs. My main club was the student newspaper where I was a photographer. I knew about all the fun events on campus, especially the ones that would have free food. I told people to show up to them so we could get good coverage and turnout, and so I would get good photos.
 Many people showed up to events because we told them too because we enjoyed spending time with each other. And free food of course. I feel we were the leaders of encouraging students to attend campus events which turned out good for the school paper, the college, and students. 
 
-Week 9: 
+##Week 9: 
 A friend of mine is very involved with her religion and church, it’s a major part of her life. She had so many church events she attended and eventually she got me to attend a ladies youth group. I went, saw its not exactly for me but still enjoyed learning about religion and the youth groups members perspectives. The leader of the group was a very charismatic and she was very passionate and knowledgeable of the subject. It was obvious the leader knew I wasn’t knowledgeable on the topics but still made me feel very included and explained things to me. I kept going with my friend just because I enjoyed learning from the leader. 
 Eventually she got married one of the men’s youth group leaders and the ladies group fell apart after she left the youth group to move. She was the one holding it together and I see her as a great leader for that and for making me interested and feel welcomed. 
 
-Week 10:
+##Week 10:
 Leadership in disaster. A story about leadership in ordinary people that stood out to me was of Luis Urzúa. He was a shift leader in a mine. He felt dangerous seeming rumbles coming in and warned his superiors who didn’t listen. Soon after the mine collapsed, trapping Luis and 33 of his workers. Staying calm he managed to keep everyone else that way and he rationed food and water for all his workers. When help came they couldn’t reach the miners, Luis communicated with helpers by making them detailed maps of how to drill in and reach them. All of the workers ended up surviving thanks to Luis and for him being able to coordinate their rescue. Not many people could have done what Luis managed. 
 
 
